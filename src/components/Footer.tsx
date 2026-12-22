@@ -137,9 +137,15 @@ export const Footer = () => {
                   </a>
                 </li>
                 <li>
-                  <div className="flex items-center gap-2 text-primary-foreground/70 text-sm">
-                    <MapPin className="w-4 h-4" />
-                    India
+                  <div className="flex items-start gap-2 text-primary-foreground/70 text-sm">
+                    <MapPin className="w-4 h-4 mt-0.5 shrink-0" />
+                    <span>
+                      PERFECTUS LEARNING HORIZON (OPC) PRIVATE LIMITED
+                      <br />
+                      H.No-3/1265, 2nd Floor, Sector-3, Vasundhara,
+                      <br />
+                      Ghaziabad, Uttar Pradesh 201012, India
+                    </span>
                   </div>
                 </li>
               </ul>
@@ -150,6 +156,7 @@ export const Footer = () => {
           <div className="border-t border-primary-foreground/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
             <div className="text-primary-foreground/60 text-sm text-center md:text-left">
               <p>© 2026 PrepForum. All rights reserved.</p>
+              <p className="mt-1">PrepForum is operated by PERFECTUS LEARNING HORIZON (OPC) PRIVATE LIMITED</p>
               <p className="mt-1">Made with ❤️ for aspirants across India</p>
             </div>
             <div className="flex items-center gap-6 text-sm">
