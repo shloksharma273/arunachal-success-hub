@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Mail, MapPin, Send, Instagram, Youtube, MessageCircle } from "lucide-react";
+import { Mail, MapPin, Phone, Send, Instagram, Youtube, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
 import emailjs from '@emailjs/browser';
@@ -10,6 +10,18 @@ const contactInfo = [
     label: "Email",
     value: "prepforum.official@gmail.com",
     href: "mailto:prepforum.official@gmail.com",
+  },
+  {
+    icon: Phone,
+    label: "Phone",
+    value: "+91 84139 25400",
+    href: "tel:+918413925400",
+  },
+  {
+    icon: Phone,
+    label: "Phone (Alternate)",
+    value: "+91 97291 47111",
+    href: "tel:+919729147111",
   },
   {
     icon: MapPin,
