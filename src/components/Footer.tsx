@@ -1,4 +1,4 @@
-import { BookOpen, Instagram, Youtube, Send, MessageCircle, Mail, MapPin, ArrowUp } from "lucide-react";
+import { BookOpen, Instagram, Youtube, Send, MessageCircle, Mail, MapPin, Phone, ArrowUp } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const quickLinks = [
@@ -134,6 +134,18 @@ export const Footer = () => {
                   <a href="mailto:prepforum.official@gmail.com" className="flex items-center gap-2 text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm">
                     <Mail className="w-4 h-4" />
                     prepforum.official@gmail.com
+                  </a>
+                </li>
+                <li>
+                  <a href="tel:+918413925400" className="flex items-center gap-2 text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm">
+                    <Phone className="w-4 h-4" />
+                    +91 84139 25400
+                  </a>
+                </li>
+                <li>
+                  <a href="tel:+919729147111" className="flex items-center gap-2 text-primary-foreground/70 hover:text-primary-foreground transition-colors text-sm">
+                    <Phone className="w-4 h-4" />
+                    +91 97291 47111
                   </a>
                 </li>
                 <li>
